@@ -1,0 +1,59 @@
+{
+  "fixtureId": "aml_14_15_2021_2022",
+  "split": "development_set",
+  "expectedFindingsOn2021PartIII": [
+    {
+      "citingSection": "§14-15",
+      "citingLeddBefore": 3,
+      "citingLeddAfter": 4,
+      "literalReference": "andre ledd bokstav c, e og f",
+      "kind": "shifted_ordinal_and_dangling_subdivision",
+      "oldTarget": { "section": "§14-15", "ledd": 2, "bokstaver": ["c", "e", "f"] },
+      "postAmendmentTargetAtLiteral": { "section": "§14-15", "ledd": 2, "bokstaver": [] },
+      "intendedNewTarget": { "section": "§14-15", "ledd": 3, "bokstaver": ["c", "e", "f"] },
+      "repairedLaterBy": "LOV-2022-04-08-19"
+    },
+    {
+      "citingSection": "§14-15",
+      "citingLeddBefore": 4,
+      "citingLeddAfter": 5,
+      "literalReference": "andre ledd bokstav e",
+      "kind": "shifted_ordinal_and_dangling_subdivision",
+      "oldTarget": { "section": "§14-15", "ledd": 2, "bokstaver": ["e"] },
+      "postAmendmentTargetAtLiteral": { "section": "§14-15", "ledd": 2, "bokstaver": [] },
+      "intendedNewTarget": { "section": "§14-15", "ledd": 3, "bokstaver": ["e"] },
+      "repairedLaterBy": "LOV-2022-04-08-19"
+    }
+  ],
+  "requiredSilenceControls": [
+    {
+      "citingSection": "§18-6",
+      "citingLedd": 1,
+      "reason": "LOV-2021-06-11-59 Part III explicitly rewrites § 18-6 første ledd in the same amendment package from '§ 14-15 femte ledd' to '§ 14-15 andre og sjette ledd'."
+    }
+  ],
+  "boundaryDateStates": {
+    "2021-12-31": {
+      "§14-15_leddCount": 5,
+      "brokenRefsCount": 0,
+      "§18-6_1_cites": "§ 14-15 femte ledd"
+    },
+    "2022-01-01": {
+      "§14-15_leddCount": 6,
+      "brokenRefsCount": 2,
+      "brokenSites": ["§14-15 ledd 4", "§14-15 ledd 5"],
+      "§18-6_1_cites": "§ 14-15 andre og sjette ledd"
+    },
+    "2022-06-30": {
+      "§14-15_leddCount": 6,
+      "brokenRefsCount": 2,
+      "brokenSites": ["§14-15 ledd 4", "§14-15 ledd 5"],
+      "durationDaysSinceBreak": 180
+    },
+    "2022-07-01": {
+      "§14-15_leddCount": 6,
+      "brokenRefsCount": 0,
+      "repairedBy": "LOV-2022-04-08-19 (FOR-2022-04-08-550)"
+    }
+  }
+}

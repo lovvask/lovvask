@@ -1,0 +1,11 @@
+# Inneholder data under Norsk lisens for offentlige data (NLOD) tilgjengeliggjort av Lovdata.
+# Kilde: lti/2022/nl-20220408-019.xml (LOV-2022-04-08-19, del I — utdrag § 14-15)
+# Ikrafttredelse: 2022-07-01 iflg. FOR-2022-04-08-550
+
+I
+
+I lov 17. juni 2005 nr. 62 om arbeidsmiljø, arbeidstid og stillingsvern mv. gjøres følgende endringer:
+
+§ 14-15 fjerde og femte ledd skal lyde:
+(4) Trekk i lønn eller feriepenger etter tredje ledd bokstav c, e og f skal begrenses til den del av kravet som overstiger det arbeidstaker med rimelighet trenger til underhold for seg og sin husstand.
+(5) Før trekk etter tredje ledd bokstav e foretas, skal arbeidsgiver drøfte grunnlaget for trekket og beløpets størrelse med arbeidstaker og med arbeidstakers tillitsvalgte med mindre arbeidstaker selv ikke ønsker det.

@@ -1,0 +1,33 @@
+{
+  "name": "lovvask",
+  "version": "0.0.1",
+  "description": "Deterministic lovteknisk linter, verified amendment calculus, and Norsk Lovtidend shift ledger for Norwegian legislation",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "lovvask": "./src/cli.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "audit:lean": "bash scripts/audit.sh",
+    "snapshot": "node scripts/snapshot.mjs",
+    "inventory": "node scripts/inventory.mjs",
+    "inkurier": "node scripts/extract-inkurier.mjs",
+    "scan": "node scripts/structural-scan.mjs",
+    "mine:lovtidend": "node scripts/mine-lovtidend.mjs",
+    "holdout": "node scripts/evaluate-holdout.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  },
+  "homepage": "https://www.lovvask.no",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lovvask/lovvask.git"
+  }
+}

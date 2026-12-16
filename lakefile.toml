@@ -1,0 +1,10 @@
+name = "lovvask"
+version = "0.1.0"
+defaultTargets = ["Lovvask", "lovvask-calculus"]
+
+[[lean_lib]]
+name = "Lovvask"
+
+[[lean_exe]]
+name = "lovvask-calculus"
+root = "Lovvask.Calculus.Main"

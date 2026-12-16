@@ -1,0 +1,87 @@
+{
+  "fixtureId": "aml_14_15_2021_2022",
+  "split": "development_set",
+  "attribution": "Inneholder data under Norsk lisens for offentlige data (NLOD) tilgjengeliggjort av Lovdata.",
+  "sourceArchive": {
+    "filename": "lovtidend-avd1-2001-2025.tar.bz2",
+    "url": "https://api.lovdata.no/v1/publicData/get/lovtidend-avd1-2001-2025.tar.bz2",
+    "sha256": "3fa3ba8e8f8c5de85ee3474048ef42fa9890a53d59bd3a25e973a0499b241dd3",
+    "retrievedAt": "2026-12-10"
+  },
+  "provenanceChain": [
+    {
+      "role": "base_enactment_aml_2005",
+      "lovtidendId": "LOV-2005-06-17-62",
+      "archiveMember": "lti/2005/nl-20050617-062.xml",
+      "bytes": 301210,
+      "sha256": "3c1352f59f81d1edd017fe601c63838d3a3944203cba2fcf0a4fbd798997208f",
+      "inForceDate": "2006-01-01"
+    },
+    {
+      "role": "pre_2021_amendment_14_15",
+      "lovtidendId": "LOV-2009-06-19-39",
+      "archiveMember": "lti/2009/nl-20090619-039.xml",
+      "bytes": 13528,
+      "sha256": "36c25b1018dba5bf1f3e921876721c792e45ffb4d7d195ea953688eaba54295f",
+      "inForceDate": "2010-01-01",
+      "commencementDecree": "FOR-2009-06-19-822"
+    },
+    {
+      "role": "commencement_decree_2009",
+      "lovtidendId": "FOR-2009-06-19-822",
+      "archiveMember": "lti/2009/sf-20090619-0822.xml",
+      "bytes": 2115,
+      "sha256": "46f5c124b2c71a57dc1d3ccd6b74d2a65d7a6f0efd8d8420b49f66c56ee40b5b"
+    },
+    {
+      "role": "pre_2021_state_18_6_ledd_1",
+      "lovtidendId": "LOV-2020-06-19-69",
+      "archiveMember": "lti/2020/nl-20200619-069.xml",
+      "bytes": 6615,
+      "sha256": "5a9ca0969b54b0578b034745512086011f396a9d34358f18204ca36211ccc737",
+      "inForceDate": "2020-07-01",
+      "commencementDecree": "FOR-2020-06-19-1233"
+    },
+    {
+      "role": "commencement_decree_2020",
+      "lovtidendId": "FOR-2020-06-19-1233",
+      "archiveMember": "lti/2020/sf-20200619-1233.xml",
+      "bytes": 2942,
+      "sha256": "81c336fbc9da6fddfa17fe0c44fcd3d1187eed1d85be698d229287d6fcd06999"
+    },
+    {
+      "role": "shift_introducing_amendment_2021",
+      "lovtidendId": "LOV-2021-06-11-59",
+      "archiveMember": "lti/2021/nl-20210611-059.xml",
+      "bytes": 10911,
+      "sha256": "8d3c0d6f2c0b511c7afde020b416e3b44818e206e0dcc6152107e794e60ff06b",
+      "inForceDatePartIII": "2022-01-01",
+      "inForceDatePartI": "2021-07-01",
+      "commencementDecree": "FOR-2021-06-11-1872"
+    },
+    {
+      "role": "commencement_decree_2021",
+      "lovtidendId": "FOR-2021-06-11-1872",
+      "archiveMember": "lti/2021/sf-20210611-1872.xml",
+      "bytes": 3281,
+      "sha256": "01daa6d843732e5b0ffcd54a4bbfc9a0673941c49752bf105351f6b0fc1495c9",
+      "note": "Body misdates the act as '10. juni 2021' with Lovtidend editorial footnote correcting to '11. juni 2021 nr. 59'."
+    },
+    {
+      "role": "repair_amendment_2022",
+      "lovtidendId": "LOV-2022-04-08-19",
+      "archiveMember": "lti/2022/nl-20220408-019.xml",
+      "bytes": 5373,
+      "sha256": "e0ebb772384b5316d36b0860283a45070350bd2a952f801f2e3d0cdba7249b72",
+      "inForceDate": "2022-07-01",
+      "commencementDecree": "FOR-2022-04-08-550"
+    },
+    {
+      "role": "commencement_decree_2022",
+      "lovtidendId": "FOR-2022-04-08-550",
+      "archiveMember": "lti/2022/sf-20220408-0550.xml",
+      "bytes": 2334,
+      "sha256": "667fcef70ad04f869e0c69651d7a256b58ada9827980f6590a8426112f153c22"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Raw downloaded Lovdata tarballs & unpacked XML (regenerable via npm run snapshot)
+data/raw/
+data/unpacked/
+
+# Dependencies & build outputs
+node_modules/
+dist/
+.lake/
+.DS_Store
+*.log
